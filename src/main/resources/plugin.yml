@@ -1,0 +1,4 @@
+name: Additions
+version: '1.0'
+main: gaetanhus.additions.Additions
+api-version: '1.21'
